@@ -3,7 +3,7 @@
 An interactive Business Intelligence web app built with **Streamlit**, **Plotly**, and **Pandas** on the real Kaggle **Sample - Superstore** dataset (9,994 records across 2014–2017).
 
 ## Live App
-- **Streamlit Community Cloud:** `https://<your-username>-superstore-kaggle-bi.streamlit.app`
+- **Streamlit Community Cloud:** `https://superstore-kaggle-bi-emrz9se2z7xqlu8a5bscss.streamlit.app/`
 
 ## Key Business Takeaways
 1. **Top & Bottom Profit Sub-Categories:** *Copiers* lead total profit ($55,617.82), while *Tables* (-$17,725.48) drag down furniture profitability.
