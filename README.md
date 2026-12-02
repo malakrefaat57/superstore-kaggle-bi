@@ -15,3 +15,8 @@ An interactive Business Intelligence web app built with **Streamlit**, **Plotly*
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
+## Dashboard Preview
+
+![Dashboard Overview](Screenshot 2026-12-03 010409.png)
+
+![Dashboard Charts & Breakdown](Screenshot 2026-12-03 010433.png)
