@@ -11,8 +11,11 @@ st.set_page_config(
     layout="wide",
 )
 
-DATA_PATH = Path(__file__).parent / "data" / "Sample - Superstore.csv"
-
+DATA_PATH = (
+    Path(__file__).parent / "data" / "Sample - Superstore.csv"
+    if (Path(__file__).parent / "data" / "Sample - Superstore.csv").exists()
+    else Path(__file__).parent / "Sample - Superstore.csv"
+)
 
 @st.cache_data
 def load_data() -> pd.DataFrame:
