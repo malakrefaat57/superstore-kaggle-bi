@@ -17,6 +17,6 @@ python -m streamlit run app.py
 ```
 ## Dashboard Preview
 
-![Dashboard Overview](Screenshot 2026-12-03 010409.png)
+![Dashboard Overview](<Screenshot 2026-12-03 010409.png>)
 
-![Dashboard Charts & Breakdown](Screenshot 2026-12-03 010433.png)
+![Dashboard Charts & Breakdown](<Screenshot 2026-12-03 010433.png>)
